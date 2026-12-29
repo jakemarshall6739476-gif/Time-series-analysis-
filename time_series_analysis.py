@@ -84,6 +84,6 @@ print(df["High_Diff"].head())
 
 #we will now conduct the ADF test to look for stationarity
 result1 = adfuller(df["High_Diff"])
-print("ADF_stat:", result[0])
-print("P-value:", result[1])
-print("Vital values:", result[4])
+print("ADF_stat:", result1[0])
+print("P-value:", result1[1])
+print("Vital values:", result1[4])
